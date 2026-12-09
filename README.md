@@ -9,16 +9,17 @@ what it is about, and the ideas behind it. Square, art-only editions are availab
 
 ## Works
 
-| | Work | Year | On Instagram | Get it |
+| | Work | Year | Instagram | Get it |
 |---|---|---|---|---|
-| ![THE PUMPKIN HOUR](THE-PUMPKIN-HOUR/images/02_poodle.png) | [THE PUMPKIN HOUR](THE-PUMPKIN-HOUR/) | 2026 | [Watch](https://www.instagram.com/gritbygraphite/reel/DgphYsNAudC/) | [Buy][buy-the-pumpkin-hour] |
-| ![CHRISTMAS EVE](CHRISTMAS-EVE/images/01_tree.png) | [CHRISTMAS EVE](CHRISTMAS-EVE/) | 2026 | [Watch](https://www.instagram.com/gritbygraphite/reel/DgsKa9wAYLE/) | [Buy][buy-christmas-eve] |
-| ![SNOWLIGHT](SNOWLIGHT/images/03_starlit.png) | [SNOWLIGHT](SNOWLIGHT/) | 2026 | — | [Buy][buy-snowlight] |
-| ![TRIMMING DAY](TRIMMING-DAY/images/03_trimmed.png) | [TRIMMING DAY](TRIMMING-DAY/) | 2026 | — | [Buy][buy-trimming-day] |
-| ![THE EVERGREEN WALTZ](THE-EVERGREEN-WALTZ/images/02_star.png) | [THE EVERGREEN WALTZ](THE-EVERGREEN-WALTZ/) | 2026 | — | [Buy][buy-the-evergreen-waltz] |
-| ![GEMINID NIGHT](GEMINID-NIGHT/images/02_fireball.png) | [GEMINID NIGHT](GEMINID-NIGHT/) | 2026 | — | [Buy][buy-geminid-night] |
-| ![MIDNIGHT LIGHTHOUSE](MIDNIGHT-LIGHTHOUSE/images/01_lamp.png) | [MIDNIGHT LIGHTHOUSE](MIDNIGHT-LIGHTHOUSE/) | 2026 | — | [Buy][buy-midnight-lighthouse] |
+| ![THE PUMPKIN HOUR](THE-PUMPKIN-HOUR/images/02_poodle.png) | [THE PUMPKIN HOUR](THE-PUMPKIN-HOUR/) | 2026 | [Reel · Dec 7, 2026](https://www.instagram.com/gritbygraphite/reel/DgphYsNAudC/) | [Buy][buy-the-pumpkin-hour] |
+| ![CHRISTMAS EVE](CHRISTMAS-EVE/images/01_tree.png) | [CHRISTMAS EVE](CHRISTMAS-EVE/) | 2026 | [Reel · Dec 8, 2026](https://www.instagram.com/gritbygraphite/reel/DgsKa9wAYLE/) | [Buy][buy-christmas-eve] |
+| ![SNOWLIGHT](SNOWLIGHT/images/03_starlit.png) | [SNOWLIGHT](SNOWLIGHT/) | 2026 | Not posted yet | [Buy][buy-snowlight] |
+| ![TRIMMING DAY](TRIMMING-DAY/images/03_trimmed.png) | [TRIMMING DAY](TRIMMING-DAY/) | 2026 | Not posted yet | [Buy][buy-trimming-day] |
+| ![THE EVERGREEN WALTZ](THE-EVERGREEN-WALTZ/images/02_star.png) | [THE EVERGREEN WALTZ](THE-EVERGREEN-WALTZ/) | 2026 | Not posted yet | [Buy][buy-the-evergreen-waltz] |
+| ![GEMINID NIGHT](GEMINID-NIGHT/images/02_fireball.png) | [GEMINID NIGHT](GEMINID-NIGHT/) | 2026 | Not posted yet | [Buy][buy-geminid-night] |
+| ![MIDNIGHT LIGHTHOUSE](MIDNIGHT-LIGHTHOUSE/images/01_lamp.png) | [MIDNIGHT LIGHTHOUSE](MIDNIGHT-LIGHTHOUSE/) | 2026 | Not posted yet | [Buy][buy-midnight-lighthouse] |
 
+Only THE PUMPKIN HOUR and CHRISTMAS EVE have been posted on Instagram so far; the other pieces are shown here first.
 More pieces join the gallery as they are finished.
 
 ## Technology

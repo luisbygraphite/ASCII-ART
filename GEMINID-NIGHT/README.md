@@ -38,6 +38,10 @@ before it and the one moment everyone who watches is waiting for.
 
 Gallery edition: 1080 × 1080 square video of the artwork, 20 seconds, 30 fps, silent.
 
+## On Instagram
+
+Not posted yet. This gallery is where it appears first.
+
 ## Get it
 
 [Buy GEMINID NIGHT][buy]

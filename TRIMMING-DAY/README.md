@@ -35,6 +35,10 @@ This is a piece about the part of the holidays I like most: not the finished tre
 
 Gallery edition: 1080 × 1080 square video of the artwork, 30 seconds, 30 fps, silent.
 
+## On Instagram
+
+Not posted yet. This gallery is where it appears first.
+
 ## Get it
 
 [Buy TRIMMING DAY][buy]

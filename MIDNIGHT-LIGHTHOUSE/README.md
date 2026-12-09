@@ -37,6 +37,10 @@ and one bird going about its business under the stars.
 
 Gallery edition: 1080 × 1080 square video of the artwork, 20 seconds, 30 fps, silent.
 
+## On Instagram
+
+Not posted yet. This gallery is where it appears first.
+
 ## Get it
 
 [Buy MIDNIGHT LIGHTHOUSE][buy]

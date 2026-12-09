@@ -35,6 +35,10 @@ I wanted the tree to feel tended rather than built: nothing is placed, everythin
 
 Gallery edition: 1080 × 1080 square video of the artwork, 30 seconds, 30 fps, silent.
 
+## On Instagram
+
+Not posted yet. This gallery is where it appears first.
+
 ## Get it
 
 [Buy SNOWLIGHT][buy]

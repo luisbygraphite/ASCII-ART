@@ -32,6 +32,10 @@ A portrait of a dog at the turn of the season, made out of the season itself.
 
 Gallery edition: 1080 × 1080 square video of the artwork, 15 seconds, 30 fps, silent.
 
+## On Instagram
+
+Posted as a reel on December 7, 2026: [watch on Instagram](https://www.instagram.com/gritbygraphite/reel/DgphYsNAudC/).
+
 ## Get it
 
 [Buy THE PUMPKIN HOUR][buy]

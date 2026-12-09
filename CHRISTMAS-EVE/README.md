@@ -35,6 +35,10 @@ I wanted the whole of Christmas Eve in twenty seconds: the waiting, the tree, an
 
 Gallery edition: 1080 × 1080 square video of the artwork, 20 seconds, 30 fps, silent.
 
+## On Instagram
+
+Posted as a reel on December 8, 2026: [watch on Instagram](https://www.instagram.com/gritbygraphite/reel/DgsKa9wAYLE/).
+
 ## Get it
 
 [Buy CHRISTMAS EVE][buy]
