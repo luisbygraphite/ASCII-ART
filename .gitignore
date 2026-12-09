@@ -1,0 +1,10 @@
+# Gallery only: source, renders and tooling stay outside this repository.
+*.py
+*.pyc
+__pycache__/
+*.npz
+*.mp4
+*.mov
+*.json
+*.log
+.DS_Store
