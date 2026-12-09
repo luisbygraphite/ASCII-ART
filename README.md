@@ -9,10 +9,15 @@ what it is about, and the ideas behind it. Square, art-only editions are availab
 
 ## Works
 
-| | Work | Year | Get it |
-|---|---|---|---|
-| ![GEMINID NIGHT](GEMINID-NIGHT/images/02_fireball.png) | [GEMINID NIGHT](GEMINID-NIGHT/) | 2026 | [Buy][buy-geminid-night] |
-| ![MIDNIGHT LIGHTHOUSE](MIDNIGHT-LIGHTHOUSE/images/01_lamp.png) | [MIDNIGHT LIGHTHOUSE](MIDNIGHT-LIGHTHOUSE/) | 2026 | [Buy][buy-midnight-lighthouse] |
+| | Work | Year | On Instagram | Get it |
+|---|---|---|---|---|
+| ![THE PUMPKIN HOUR](THE-PUMPKIN-HOUR/images/02_poodle.png) | [THE PUMPKIN HOUR](THE-PUMPKIN-HOUR/) | 2026 | [Watch](https://www.instagram.com/gritbygraphite/reel/DgphYsNAudC/) | [Buy][buy-the-pumpkin-hour] |
+| ![CHRISTMAS EVE](CHRISTMAS-EVE/images/01_tree.png) | [CHRISTMAS EVE](CHRISTMAS-EVE/) | 2026 | [Watch](https://www.instagram.com/gritbygraphite/reel/DgsKa9wAYLE/) | [Buy][buy-christmas-eve] |
+| ![SNOWLIGHT](SNOWLIGHT/images/03_starlit.png) | [SNOWLIGHT](SNOWLIGHT/) | 2026 | — | [Buy][buy-snowlight] |
+| ![TRIMMING DAY](TRIMMING-DAY/images/03_trimmed.png) | [TRIMMING DAY](TRIMMING-DAY/) | 2026 | — | [Buy][buy-trimming-day] |
+| ![THE EVERGREEN WALTZ](THE-EVERGREEN-WALTZ/images/02_star.png) | [THE EVERGREEN WALTZ](THE-EVERGREEN-WALTZ/) | 2026 | — | [Buy][buy-the-evergreen-waltz] |
+| ![GEMINID NIGHT](GEMINID-NIGHT/images/02_fireball.png) | [GEMINID NIGHT](GEMINID-NIGHT/) | 2026 | — | [Buy][buy-geminid-night] |
+| ![MIDNIGHT LIGHTHOUSE](MIDNIGHT-LIGHTHOUSE/images/01_lamp.png) | [MIDNIGHT LIGHTHOUSE](MIDNIGHT-LIGHTHOUSE/) | 2026 | — | [Buy][buy-midnight-lighthouse] |
 
 More pieces join the gallery as they are finished.
 
@@ -40,5 +45,10 @@ Full terms in [LICENSE](LICENSE).
 © 2026 Luis Hahm (함준태), published as Grit (@gritbygraphite). All rights reserved.
 
 [shop]: https://SHOP_URL
+[buy-the-pumpkin-hour]: https://SHOP_URL/the-pumpkin-hour
+[buy-christmas-eve]: https://SHOP_URL/christmas-eve
+[buy-snowlight]: https://SHOP_URL/snowlight
+[buy-trimming-day]: https://SHOP_URL/trimming-day
+[buy-the-evergreen-waltz]: https://SHOP_URL/the-evergreen-waltz
 [buy-geminid-night]: https://SHOP_URL/geminid-night
 [buy-midnight-lighthouse]: https://SHOP_URL/midnight-lighthouse
