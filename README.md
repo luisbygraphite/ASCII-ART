@@ -36,7 +36,7 @@ A purchase from the shop comes with its own license, shown at checkout, that tel
 Spotted a Grit piece posted without credit? Please let us know on Instagram [@gritbygraphite](https://instagram.com/gritbygraphite).
 Full terms in [LICENSE](LICENSE).
 
-© 2026 Grit (@gritbygraphite). All rights reserved.
+© 2026 Luis Hahm (함준태), published as Grit (@gritbygraphite). All rights reserved.
 
 [shop]: https://SHOP_URL
 [buy-geminid-night]: https://SHOP_URL/geminid-night
