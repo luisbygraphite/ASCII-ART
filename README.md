@@ -13,13 +13,7 @@ what it is about, and the ideas behind it. Square, art-only editions will be ava
 |---|---|---|---|---|
 | ![THE PUMPKIN HOUR](THE-PUMPKIN-HOUR/images/02_poodle.png) | [THE PUMPKIN HOUR](THE-PUMPKIN-HOUR/) | 2026 | [Reel · Dec 7, 2026](https://www.instagram.com/gritbygraphite/reel/DgphYsNAudC/) | Coming soon |
 | ![CHRISTMAS EVE](CHRISTMAS-EVE/images/01_tree.png) | [CHRISTMAS EVE](CHRISTMAS-EVE/) | 2026 | [Reel · Dec 8, 2026](https://www.instagram.com/gritbygraphite/reel/DgsKa9wAYLE/) | Coming soon |
-| ![SNOWLIGHT](SNOWLIGHT/images/03_starlit.png) | [SNOWLIGHT](SNOWLIGHT/) | 2026 | Not posted yet | Coming soon |
-| ![TRIMMING DAY](TRIMMING-DAY/images/03_trimmed.png) | [TRIMMING DAY](TRIMMING-DAY/) | 2026 | Not posted yet | Coming soon |
-| ![THE EVERGREEN WALTZ](THE-EVERGREEN-WALTZ/images/02_star.png) | [THE EVERGREEN WALTZ](THE-EVERGREEN-WALTZ/) | 2026 | Not posted yet | Coming soon |
-| ![GEMINID NIGHT](GEMINID-NIGHT/images/02_fireball.png) | [GEMINID NIGHT](GEMINID-NIGHT/) | 2026 | Not posted yet | Coming soon |
-| ![MIDNIGHT LIGHTHOUSE](MIDNIGHT-LIGHTHOUSE/images/01_lamp.png) | [MIDNIGHT LIGHTHOUSE](MIDNIGHT-LIGHTHOUSE/) | 2026 | Not posted yet | Coming soon |
 
-Only THE PUMPKIN HOUR and CHRISTMAS EVE have been posted on Instagram so far; the other pieces are shown here first.
 More pieces join the gallery as they are finished.
 
 ## Technology
