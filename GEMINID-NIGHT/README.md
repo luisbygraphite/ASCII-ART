@@ -44,10 +44,9 @@ Not posted yet. This gallery is where it appears first.
 
 ## Get it
 
-[Buy GEMINID NIGHT][buy]
+Coming soon.
 
 ---
 
 © 2026 Grit · Instagram [@gritbygraphite](https://instagram.com/gritbygraphite) · All rights reserved. See [LICENSE](../LICENSE).
 
-[buy]: https://SHOP_URL/geminid-night

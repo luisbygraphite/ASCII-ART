@@ -41,10 +41,9 @@ Posted as a reel on December 8, 2026: [watch on Instagram](https://www.instagram
 
 ## Get it
 
-[Buy CHRISTMAS EVE][buy]
+Coming soon.
 
 ---
 
 © 2026 Luis Hahm (함준태), published as Grit · Instagram [@gritbygraphite](https://instagram.com/gritbygraphite) · All rights reserved. See [LICENSE](../LICENSE).
 
-[buy]: https://SHOP_URL/christmas-eve

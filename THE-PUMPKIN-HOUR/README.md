@@ -38,10 +38,9 @@ Posted as a reel on December 7, 2026: [watch on Instagram](https://www.instagram
 
 ## Get it
 
-[Buy THE PUMPKIN HOUR][buy]
+Coming soon.
 
 ---
 
 © 2026 Luis Hahm (함준태), published as Grit · Instagram [@gritbygraphite](https://instagram.com/gritbygraphite) · All rights reserved. See [LICENSE](../LICENSE).
 
-[buy]: https://SHOP_URL/the-pumpkin-hour
