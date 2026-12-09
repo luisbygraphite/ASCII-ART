@@ -12,6 +12,7 @@ what it is about, and the ideas behind it. Square, art-only editions are availab
 | | Work | Year | Get it |
 |---|---|---|---|
 | ![GEMINID NIGHT](GEMINID-NIGHT/images/02_fireball.png) | [GEMINID NIGHT](GEMINID-NIGHT/) | 2026 | [Buy][buy-geminid-night] |
+| ![MIDNIGHT LIGHTHOUSE](MIDNIGHT-LIGHTHOUSE/images/01_lamp.png) | [MIDNIGHT LIGHTHOUSE](MIDNIGHT-LIGHTHOUSE/) | 2026 | [Buy][buy-midnight-lighthouse] |
 
 More pieces join the gallery as they are finished.
 
@@ -40,3 +41,4 @@ Full terms in [LICENSE](LICENSE).
 
 [shop]: https://SHOP_URL
 [buy-geminid-night]: https://SHOP_URL/geminid-night
+[buy-midnight-lighthouse]: https://SHOP_URL/midnight-lighthouse
